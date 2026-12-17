@@ -1,5 +1,6 @@
 // Self-Incriminating Bug Lines: writes one bug-report subject line to
-// /output/entry.txt. The reporter is obviously the one at fault.
+// /output/entry.txt. The reporter is obviously the one at fault, and
+// the line stays a single sentence so the punch lands immediately.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
